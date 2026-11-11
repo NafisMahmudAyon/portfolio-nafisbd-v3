@@ -3,7 +3,7 @@ import { FacebookMessageModel } from "@/lib/data/legacy-models";
 import { connectDB } from "@/lib/server/db";
 
 function getAppUrl(): string {
-  return (process.env.NEXT_PUBLIC_APP_URL || "https://nafisbd.com").replace(/\/$/, "");
+  return (process.env.NEXT_PUBLIC_APP_URL || "https://portfolio.nafisbd.com").replace(/\/$/, "");
 }
 
 export interface FacebookMessagingEvent {

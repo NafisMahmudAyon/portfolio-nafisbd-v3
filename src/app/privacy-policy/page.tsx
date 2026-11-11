@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Privacy Policy | Nafis Mahmud Ayon (NafisBD)",
     description:
       "Privacy Policy and Data Protection guidelines for Nafis Mahmud Ayon portfolio, services, and NafisBD Bot automated Facebook applications.",
-    url: "https://nafisbd.com/privacy-policy",
+    url: "https://portfolio.nafisbd.com/privacy-policy",
     type: "website",
   },
   twitter: {
@@ -38,7 +38,7 @@ export default function PrivacyPolicyPage() {
       <p>
         Welcome to <strong>Nafis Mahmud Ayon</strong> (&quot;NafisBD&quot;, &quot;we&quot;,
         &quot;us&quot;, or &quot;our&quot;), accessible from{" "}
-        <a href="https://nafisbd.com">https://nafisbd.com</a>. This Privacy Policy outlines how our
+        <a href="https://portfolio.nafisbd.com">https://portfolio.nafisbd.com</a>. This Privacy Policy outlines how our
         website and automated social integrations, including the <strong>NafisBD Bot</strong>{" "}
         Facebook application (App ID: 1772730257342658), collect, use, and protect your information.
       </p>
@@ -181,7 +181,7 @@ export default function PrivacyPolicyPage() {
             <a href="mailto:nafismahmud0@gmail.com">nafismahmud0@gmail.com</a>
           </p>
           <p className="mt-1.5">
-            <strong>Website:</strong> <a href="https://nafisbd.com">https://nafisbd.com</a>
+            <strong>Website:</strong> <a href="https://portfolio.nafisbd.com">https://portfolio.nafisbd.com</a>
           </p>
           <p className="mt-1.5">
             <strong>Location:</strong> Dhaka, Bangladesh

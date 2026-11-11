@@ -39,7 +39,7 @@ export default function OpenGraphImage() {
             <span style={{ color: "#f2f2ee", fontWeight: 600 }}>NAFISBD</span>
             <span style={{ color: "#c6f432", fontWeight: 700 }}>.</span>
           </div>
-          <span>nafisbd.com</span>
+          <span>portfolio.nafisbd.com</span>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>

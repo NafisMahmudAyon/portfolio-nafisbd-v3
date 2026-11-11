@@ -65,7 +65,7 @@ export async function GET(req: NextRequest) {
 
     revalidateBlogRoutes(result.blog.slug);
 
-    const appUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://nafisbd.com").replace(
+    const appUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://portfolio.nafisbd.com").replace(
       /\/$/,
       "",
     );
@@ -124,7 +124,7 @@ export async function POST(req: NextRequest) {
 
     revalidateBlogRoutes(result.blog.slug);
 
-    const appUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://nafisbd.com").replace(
+    const appUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://portfolio.nafisbd.com").replace(
       /\/$/,
       "",
     );

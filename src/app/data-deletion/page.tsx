@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "User Data Deletion Instructions | Nafis Mahmud Ayon",
     description:
       "Instructions for Facebook users to request deletion of their data associated with the NafisBD Bot application.",
-    url: "https://nafisbd.com/data-deletion",
+    url: "https://portfolio.nafisbd.com/data-deletion",
     type: "website",
   },
   twitter: {
@@ -98,7 +98,7 @@ export default function DataDeletionPage() {
         <div className="rounded-2xl border border-line bg-surface p-5 text-sm">
           <p>
             <strong>Data Controller:</strong> Nafis Mahmud Ayon | Portfolio:{" "}
-            <a href="https://nafisbd.com">https://nafisbd.com</a>
+            <a href="https://portfolio.nafisbd.com">https://portfolio.nafisbd.com</a>
           </p>
           <p className="mt-1.5">
             <strong>Support Email:</strong>{" "}

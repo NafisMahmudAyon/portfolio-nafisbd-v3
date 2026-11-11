@@ -99,7 +99,7 @@ export default function BlogOpenGraphImage() {
           }}
         >
           <span>Daily Updates · In-Depth Code Walkthroughs</span>
-          <span style={{ color: "#c6f432" }}>nafisbd.com/blog</span>
+          <span style={{ color: "#c6f432" }}>portfolio.nafisbd.com/blog</span>
         </div>
       </div>
     ),

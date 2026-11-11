@@ -40,7 +40,7 @@ interface LegacyProjectRecord {
  * projects are filtered by array indices `[2, 6, 7, 10, 9, 8]`, yielding
  * these 5 featured slugs on `/` while `/projects` shows all 10 records.
  * Putting these 5 first guarantees `getProjects().slice(0, 5)` on Home
- * matches https://nafisbd.com 1:1 while `getProjects()` returns all 10.
+ * matches https://portfolio.nafisbd.com 1:1 while `getProjects()` returns all 10.
  */
 const HOME_FEATURED_SLUGS = [
   "comboblocks",

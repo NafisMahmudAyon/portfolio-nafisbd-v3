@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Terms of Service | Nafis Mahmud Ayon (NafisBD)",
     description:
       "Terms of Service governing the use of Nafis Mahmud Ayon portfolio, services, and NafisBD Bot automated Facebook applications.",
-    url: "https://nafisbd.com/terms",
+    url: "https://portfolio.nafisbd.com/terms",
     type: "website",
   },
   twitter: {
@@ -37,7 +37,7 @@ export default function TermsOfServicePage() {
     <LegalLayout title="Terms of Service" lastUpdated="October 11, 2026" toc={TOC}>
       <p>
         These Terms of Service (&quot;Terms&quot;) govern your access to and use of the website{" "}
-        <a href="https://nafisbd.com">https://nafisbd.com</a>, our web development consulting
+        <a href="https://portfolio.nafisbd.com">https://portfolio.nafisbd.com</a>, our web development consulting
         services, and our automated social integrations, including the <strong>NafisBD Bot</strong>{" "}
         Facebook application.
       </p>
@@ -121,7 +121,7 @@ export default function TermsOfServicePage() {
             <a href="mailto:nafismahmud0@gmail.com">nafismahmud0@gmail.com</a>
           </p>
           <p className="mt-1.5">
-            <strong>Website:</strong> <a href="https://nafisbd.com">https://nafisbd.com</a>
+            <strong>Website:</strong> <a href="https://portfolio.nafisbd.com">https://portfolio.nafisbd.com</a>
           </p>
         </div>
       </section>

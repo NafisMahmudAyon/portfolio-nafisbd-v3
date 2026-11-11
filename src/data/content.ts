@@ -1,6 +1,6 @@
 /**
  * Single source of truth for all portfolio copy.
- * Content is migrated 1:1 from https://nafisbd.com — change UI, not words.
+ * Content is migrated 1:1 from https://portfolio.nafisbd.com — change UI, not words.
  * (Fix obvious typos only; list them in docs/01-content-inventory.md.)
  */
 
@@ -282,7 +282,7 @@ export const resumeCv = {
   links: [
     { label: "GitHub", href: "https://github.com/NafisMahmudAyon", icon: "github" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/nafis-mahmud-ayon/", icon: "linkedin" },
-    { label: "Portfolio", href: "https://nafisbd.com", icon: "globe" },
+    { label: "Portfolio", href: "https://portfolio.nafisbd.com", icon: "globe" },
   ],
   careerObjective:
     "Frontend Developer with 4+ years of experience building responsive, high-performance interfaces with React, Next.js, TypeScript, and modern CSS. Skilled in reusable component architecture, efficient state management, REST API integration, and performance optimization (lazy loading, memoization, Core Web Vitals). Experienced in translating designs into polished, accessible UIs and collaborating closely with designers and backend teams to ship reliable web applications.",
