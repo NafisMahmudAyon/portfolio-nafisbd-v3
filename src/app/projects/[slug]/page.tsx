@@ -31,6 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = `${project.title} | ${site.name}`;
   const keywords = Array.from(new Set([...project.tags, ...(project.stack ?? [])]));
+  const ogImg = project.image || `${site.url}/projects/opengraph-image`;
   return {
     title,
     description: project.description,
@@ -43,13 +44,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `${site.url}/projects/${project.slug}`,
       siteName: `${site.name} Portfolio`,
       type: "article",
-      images: [{ url: project.image, width: 1200, height: 630, alt: project.title }],
+      images: [{ url: ogImg, width: 1200, height: 630, alt: project.title }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: project.description,
-      images: [project.image],
+      images: [ogImg],
     },
   };
 }

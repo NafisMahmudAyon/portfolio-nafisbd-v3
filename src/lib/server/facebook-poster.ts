@@ -30,10 +30,9 @@ export async function postBlogToFacebook(
 ): Promise<FacebookPostResult> {
   const FB_PAGE_ID = process.env.FB_PAGE_ID;
   const FB_PAGE_ACCESS_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN;
-  const APP_URL = (process.env.NEXT_PUBLIC_APP_URL || "https://nafisbd.com").replace(
-    /\/$/,
-    "",
-  );
+  const APP_URL = (
+    process.env.NEXT_PUBLIC_APP_URL || "https://portfolio.nafisbd.com"
+  ).replace(/\/$/, "");
 
   if (!FB_PAGE_ID || !FB_PAGE_ACCESS_TOKEN) {
     console.warn(

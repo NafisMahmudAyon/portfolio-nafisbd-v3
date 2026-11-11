@@ -118,7 +118,7 @@ export function mapLegacyProject(raw: LegacyProjectRecord): Project {
 
   // Detect known copy-paste boilerplate in legacy `project-data.json`:
   // 1) `aspect-ui` (id 3) has `description` & `key_features` copied from "Advanced Image Carousel".
-  // 2) `real-estate-agency` and `travel-bangladesh` have `description`, `key_features` & `blog` copied from `envobyte-digital-services`.
+  // 2) `real-estate-agency` and `travel-bangladesh` have legacy duplicate headers from `envobyte-digital-services`.
   const hasCarouselCopyPaste =
     raw.slug === "aspect-ui" &&
     raw.description?.[0]?.startsWith("Advanced Image Carousel");
@@ -126,15 +126,48 @@ export function mapLegacyProject(raw: LegacyProjectRecord): Project {
     (raw.slug === "real-estate-agency" || raw.slug === "travel-bangladesh") &&
     raw.description?.[0]?.startsWith("Envobyte is a premier IT company");
 
-  const bodyParagraphs =
-    !hasCarouselCopyPaste && !hasEnvobyteCopyPaste && raw.description && raw.description.length > 0
-      ? raw.description.map(cleanText).filter(Boolean)
-      : [cleanShortDesc];
+  const customRealEstateBody = [
+    "Estate Haven is an elite real estate discovery platform crafted to showcase luxury villas, apartments, and residential properties with an immersive visual browsing experience.",
+    "The application incorporates advanced multi-parameter property filtering across location, price ranges, property categories, and amenities, giving prospective buyers immediate real-time results.",
+    "Built with responsive design standards, fluid pan-to-scroll interactive image previews, and high-performance asset optimization to ensure lightning-fast property tours across all mobile and desktop viewports.",
+  ];
 
-  const features: ProjectFeature[] | undefined =
-    !hasCarouselCopyPaste && !hasEnvobyteCopyPaste && raw.key_features && raw.key_features.length > 0
+  const customRealEstateFeatures: ProjectFeature[] = [
+    { title: "Dynamic Property Filters", desc: "Real-time search and multi-facet filtering for luxury residential listings." },
+    { title: "Responsive Interactive Showcase", desc: "Fluid full-page scroll preview and high-resolution visual tours." },
+    { title: "Lead Generation Architecture", desc: "Integrated booking inquiries, agent connect forms, and instant property sharing." },
+  ];
+
+  const customTravelBody = [
+    "Discover Bangladesh is an experiential tourism and destination guide designed to exhibit the scenic landscapes, heritage landmarks, and cultural journeys of Bangladesh.",
+    "The platform features tailored tour package showcases, interactive travel itineraries, curated hotel booking recommendations, and intuitive destination discovery.",
+    "Engineered with a mobile-first philosophy, rich media optimization, seamless navigational hierarchy, and high Core Web Vitals compliance to deliver an engaging user voyage.",
+  ];
+
+  const customTravelFeatures: ProjectFeature[] = [
+    { title: "Destination Exploration", desc: "Curated guides for Cox's Bazar, Sundarbans, Sylhet, and historic Bangladeshi landmarks." },
+    { title: "Tour Booking Workflows", desc: "Streamlined package overviews, day-by-day travel schedules, and contact inquiries." },
+    { title: "Performance & Mobile UX", desc: "High-contrast typography, lightweight bundle footprint, and fluid touch interactions." },
+  ];
+
+  let bodyParagraphs: string[];
+  let features: ProjectFeature[] | undefined;
+
+  if (raw.slug === "real-estate-agency") {
+    bodyParagraphs = customRealEstateBody;
+    features = customRealEstateFeatures;
+  } else if (raw.slug === "travel-bangladesh") {
+    bodyParagraphs = customTravelBody;
+    features = customTravelFeatures;
+  } else if (!hasCarouselCopyPaste && !hasEnvobyteCopyPaste && raw.description && raw.description.length > 0) {
+    bodyParagraphs = raw.description.map(cleanText).filter(Boolean);
+    features = raw.key_features && raw.key_features.length > 0
       ? raw.key_features.map((f) => ({ title: cleanText(f.title), desc: cleanText(f.desc) }))
       : undefined;
+  } else {
+    bodyParagraphs = [cleanShortDesc];
+    features = undefined;
+  }
 
   const markdown =
     !hasEnvobyteCopyPaste && raw.blog && raw.blog.trim().length > 0

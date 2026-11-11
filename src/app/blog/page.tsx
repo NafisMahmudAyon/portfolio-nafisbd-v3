@@ -28,7 +28,14 @@ export const metadata: Metadata = {
       "Daily tech insights, guides, and tutorials on modern web development, TypeScript, and AI engineering.",
     url: `${site.url}/blog`,
     siteName: `${site.name} Portfolio`,
-    images: [{ url: site.ogImage, width: 1200, height: 630, alt: `${site.name} Tech Blog` }],
+    images: [
+      {
+        url: `${site.url}/blog/opengraph-image`,
+        width: 1200,
+        height: 630,
+        alt: `${site.name} Tech Blog & Tutorials`,
+      },
+    ],
     type: "website",
   },
   twitter: {
@@ -36,7 +43,7 @@ export const metadata: Metadata = {
     title: "Tech Blog & AI Tutorials | Nafis Mahmud Ayon",
     description:
       "Daily tech insights, guides, and tutorials on modern web development, TypeScript, and AI engineering.",
-    images: [site.ogImage],
+    images: [`${site.url}/blog/opengraph-image`],
   },
 };
 

@@ -5,12 +5,12 @@
  */
 
 export const site = {
-  url: "https://nafisbd.com",
+  url: (process.env.NEXT_PUBLIC_APP_URL || "https://portfolio.nafisbd.com").replace(/\/$/, ""),
   name: "Nafis Mahmud Ayon",
   brand: "NafisBD",
-  title: "Nafis Mahmud Ayon | Portfolio",
+  title: "Nafis Mahmud Ayon | Frontend Developer",
   description:
-    "I am a passionate and versatile software developer with expertise in both frontend and backend technologies. I specialize in building dynamic web applications using HTML, CSS, JavaScript, React, Next.js, and Node.js.",
+    "Frontend & Full-Stack Developer specializing in React, Next.js, TypeScript, and WordPress. Crafting fast, accessible, and high-performance web experiences.",
   ogImage: "/images/profile.png",
   twitter: "@nafis_ayon_bd",
   email: "nafismahmudayon@gmail.com",

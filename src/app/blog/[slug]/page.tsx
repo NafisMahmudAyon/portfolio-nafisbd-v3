@@ -38,29 +38,48 @@ function formatFullDate(iso: string): string {
   }).format(d);
 }
 
+function cleanSeoDescription(text: string, maxLen = 155): string {
+  const plain = text
+    .replace(/<[^>]+>/g, " ")
+    .replace(/[`*_~#\[\]()]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (plain.length <= maxLen) return plain;
+  return `${plain.slice(0, maxLen - 1).trim()}…`;
+}
+
+function cleanSeoTitle(postTitle: string, brand = site.brand, maxLen = 60): string {
+  const cleanTitle = postTitle.trim();
+  const withBrand = `${cleanTitle} | ${brand}`;
+  if (withBrand.length <= maxLen) return withBrand;
+  if (cleanTitle.length <= maxLen) return cleanTitle;
+  return `${cleanTitle.slice(0, maxLen - 1).trim()}…`;
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = await getPost(slug);
 
   if (!post) {
     return {
-      title: `Article Not Found | ${site.name}`,
+      title: `Article Not Found | ${site.brand}`,
       description: "The requested article could not be found.",
     };
   }
 
-  const title = `${post.title} | ${site.name}`;
-  const ogImg = post.coverImage || site.ogImage;
+  const title = cleanSeoTitle(post.title);
+  const description = cleanSeoDescription(post.excerpt);
+  const ogImg = post.coverImage || `${site.url}/blog/opengraph-image`;
 
   return {
     title,
-    description: post.excerpt,
+    description,
     keywords: post.tags,
     authors: [{ name: post.author ?? site.name, url: site.url }],
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
-      title,
-      description: post.excerpt,
+      title: post.title,
+      description,
       url: `${site.url}/blog/${post.slug}`,
       siteName: `${site.name} Portfolio`,
       type: "article",
@@ -73,8 +92,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      title,
-      description: post.excerpt,
+      title: post.title,
+      description,
       images: [ogImg],
       creator: site.twitter,
     },

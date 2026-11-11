@@ -53,8 +53,7 @@ export const metadata: Metadata = {
     url: site.url,
     siteName: `${site.name} Portfolio`,
     title: site.title,
-    description:
-      "I am a passionate and versatile software developer specializing in building dynamic web applications with React, Next.js, TypeScript, and WordPress.",
+    description: site.description,
     locale: "en_US",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.title }],
   },
@@ -63,8 +62,7 @@ export const metadata: Metadata = {
     site: site.twitter,
     creator: site.twitter,
     title: site.title,
-    description:
-      "I am a passionate software developer building modern web applications with React, Next.js, TypeScript, and WordPress.",
+    description: site.description,
     images: ["/opengraph-image"],
   },
 };

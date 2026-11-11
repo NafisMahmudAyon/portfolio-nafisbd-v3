@@ -15,13 +15,20 @@ export const metadata: Metadata = {
     description: resumeCv.careerObjective,
     url: `${site.url}/resume`,
     type: "profile",
-    images: [{ url: site.ogImage, width: 800, height: 800, alt: resumeCv.name }],
+    images: [
+      {
+        url: `${site.url}/resume/opengraph-image`,
+        width: 1200,
+        height: 630,
+        alt: `Resume — ${resumeCv.name} | ${resumeCv.role}`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `Resume — ${resumeCv.name} | ${resumeCv.role}`,
     description: resumeCv.careerObjective,
-    images: [site.ogImage],
+    images: [`${site.url}/resume/opengraph-image`],
   },
 };
 

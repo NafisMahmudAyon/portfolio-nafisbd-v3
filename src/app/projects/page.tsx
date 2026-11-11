@@ -28,14 +28,21 @@ export const metadata: Metadata = {
     url: `${site.url}/projects`,
     siteName: `${site.name} Portfolio`,
     type: "website",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: `${site.name} Projects` }],
+    images: [
+      {
+        url: `${site.url}/projects/opengraph-image`,
+        width: 1200,
+        height: 630,
+        alt: `${site.name} Selected Works & Projects`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `Projects | ${site.name}`,
     description:
       "Explore web applications, WordPress Gutenberg block libraries, React UI systems, and frontend projects built by Nafis Mahmud Ayon.",
-    images: ["/opengraph-image"],
+    images: [`${site.url}/projects/opengraph-image`],
   },
 };
 

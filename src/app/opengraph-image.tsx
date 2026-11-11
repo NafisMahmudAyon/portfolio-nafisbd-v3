@@ -21,6 +21,7 @@ export default function OpenGraphImage() {
           padding: "64px 76px",
           background: "#0a0a0b",
           color: "#f2f2ee",
+          fontFamily: "system-ui, -apple-system, sans-serif",
         }}
       >
         <div
@@ -53,7 +54,7 @@ export default function OpenGraphImage() {
               color: "#9b9ba4",
             }}
           >
-            <div style={{ width: 44, height: 2, background: "#c6f432" }} />
+            <div style={{ display: "flex", width: 44, height: 2, background: "#c6f432" }} />
             <span>Frontend Web Developer</span>
           </div>
 
@@ -73,6 +74,7 @@ export default function OpenGraphImage() {
 
           <div
             style={{
+              display: "flex",
               maxWidth: 880,
               fontSize: 27,
               lineHeight: 1.42,
