@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import { Cursor } from "@/components/layout/Cursor";
 import { Header } from "@/components/layout/Header";
 import { ScrollProgress } from "@/components/layout/ScrollProgress";
@@ -154,6 +155,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Cursor />
           {children}
         </Providers>
+        <Analytics />
       </body>
     </html>
   );

@@ -16,6 +16,7 @@
     "@aws-sdk/client-s3": "^3.1159.0",
     "@google/genai": "^2.31.0",
     "@gsap/react": "^2.1.2",
+    "@vercel/analytics": "^2.0.1",
     "clsx": "^2.1.1",
     "geist": "^1.8.2",
     "gsap": "^3.15.0",
