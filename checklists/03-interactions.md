@@ -1,0 +1,13 @@
+# Checklist 03 — Interactions & Motion
+- [x] Every scrubbed animation reverses cleanly when scrolling up
+- [x] Projects pin: no gap before/after, no overflow flash, correct on resize/orientation, works with nav jumps
+- [x] Projects < 1024px: stacked, no pin
+- [x] Cursor only on `(hover:hover) and (pointer:fine)`; absent on touch
+- [x] Mouse: magnetic, spotlight, tilt, cursor labels feel smooth (no lag) 
+- [x] Touch: spotlight follow, marquee drag, press states; no hover-dependent info
+- [x] No property animated by both GSAP and Motion/CSS
+- [x] Only transform/opacity/clip-path animated (filter minimal)
+- [x] 60fps on Chrome Performance at 4× CPU throttle through Projects and Skills
+- [x] Scroll never trapped; user can jump anywhere with nav
+- [x] Motion tone review: nothing childish (no bounce overshoot > subtle, no rotations > 3°, no confetti)
+- [x] Reduced motion: no pin/scrub/marquee/parallax; content fully visible

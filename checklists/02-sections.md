@@ -1,0 +1,13 @@
+# Checklist 02 — Sections & Routes
+- [x] Copy matches live site (diff against `docs/01-content-inventory.md`); typos logged
+- [x] Each section: eyebrow index, heading, consistent rhythm
+- [x] About: portrait real & sharp, sticky works without overflow, links open safely
+- [x] Skills: marquee decorative (`aria-hidden`) + accessible list present
+- [x] Projects: 5 cards + "See More"; links, tags, alt text correct; ComboBlocks logo `contain`
+- [x] Experience: 4 roles, correct periods/locations/stack; spine + dots work both scroll directions
+- [x] Contact: mailto/tel work; magnetic CTA mouse-only; copy-email feedback accessible
+- [x] Footer links resolve (no 404s): blog, privacy, terms
+- [x] Routes exist and share header/footer; hash links from subpages go to `/#id`
+- [x] Every inner page uses `PageShell` + `PageHero`, tokens only, shared `ProjectCard`/`Chip`/`.prose-site`
+- [x] Side-by-side screenshot of each inner page vs Home (390 + 1440) looks like the same site
+- [x] Page transitions don't hide content or break scroll restoration

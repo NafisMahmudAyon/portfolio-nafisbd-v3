@@ -1,0 +1,11 @@
+# Checklist 00 — Setup
+- [x] `npm install` succeeds on Node ≥ 20.9
+- [x] `npm run dev` serves `/` with no console errors
+- [x] `npm run typecheck`, `npm run lint`, `npm run build` all pass
+- [x] `npm run assets` ran; images exist in `public/images`
+- [x] Git initialised; first commit made; Vercel preview connected
+- [x] `LEGACY_PATH` set in `.env.local`; `npm run legacy:inspect` ran; `docs/legacy-analysis.md` has no secrets
+- [x] Field mapping (docs/10 §4) complete; data-source decision logged
+- [x] Provider returns real posts/projects (drafts excluded); `DATA_SOURCE` set; env names in `.env.example`
+- [x] Legacy folder untouched (no edits, no DB writes); no `.env` values anywhere in repo
+- [x] `docs/` read; open content questions answered or defaulted in `DECISIONS.md`

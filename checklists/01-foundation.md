@@ -1,0 +1,11 @@
+# Checklist 01 — Foundation & Hero
+- [x] Tokens only (no hard-coded colours/sizes in components)
+- [x] GSAP imported only from `@/lib/gsap`; every animation in `useGSAP` with scope + `matchMedia`
+- [x] Lenis + ScrollTrigger sync: no jitter, anchors land under the fixed header
+- [x] Hero: text visible without JS animation; LCP element is text or a properly sized image
+- [x] Intro (if built): ≤1.2s, skippable, once per session, none under reduced motion
+- [x] Header: blur after 80px, active state correct, hide/show on scroll direction, Esc closes menu, focus trapped & restored
+- [x] 390px: no horizontal scroll; display type does not overflow
+- [x] 1440px: grid lines, spacing and type scale match `docs/02-design-guide.md`
+- [x] `ScrollTrigger.refresh()` after fonts/images ready; resize/orientation verified
+- [x] Reduced motion: hero static, content visible

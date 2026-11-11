@@ -1,0 +1,11 @@
+# Checklist 05 — Release Gate (all must be ✅)
+- [x] Checklists 00–04 complete
+- [x] `typecheck`, `lint`, `build` clean; no console errors/warnings in production
+- [x] Screenshots for 390 / 768 / 1440 / 1920 in `docs/qa/`
+- [ ] Tested: iOS Safari, Chrome Android, Chrome/Firefox/Safari desktop
+- [ ] Content parity signed off by Nafis (resume link, contact, projects)
+- [x] SEO: metadata, OG image, sitemap, robots, canonical verified
+- [x] Redirects for any changed URLs
+- [x] Legal pages present
+- [x] Rollback plan noted (old build kept)
+- [ ] Domain cut-over done; post-deploy smoke test passes
