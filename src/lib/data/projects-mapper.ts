@@ -43,6 +43,7 @@ interface LegacyProjectRecord {
  * matches https://portfolio.nafisbd.com 1:1 while `getProjects()` returns all 10.
  */
 const HOME_FEATURED_SLUGS = [
+  "imazgen",
   "comboblocks",
   "real-estate-agency",
   "travel-bangladesh",

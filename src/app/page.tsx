@@ -14,7 +14,7 @@ export const revalidate = 3600;
 
 export default async function Home() {
   // Home shows the featured set; the full list lives on /projects.
-  const projects = (await getProjects()).slice(0, 5);
+  const projects = (await getProjects()).slice(0, 6);
 
   return (
     <>

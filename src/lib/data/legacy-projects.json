@@ -884,5 +884,99 @@
       "Perfect for real estate, rental, or hospitality businesses seeking online presence."
     ],
     "mode": "scroll"
+  },
+  {
+    "id": 12,
+    "created_at": "2026-11-01T00:00:00.000+00:00",
+    "title": "ImaZGen",
+    "slug": "imazgen",
+    "short_description": "ImaZGen is a 100% free, SEO-first library of 18,000+ curated AI image prompts with remixable {{variable}} templates, reverse image-to-prompt search, and an open MCP server for Claude, Cursor, ComfyUI, n8n and more.",
+    "project_type": [
+      "Web Development",
+      "Full-Stack Application",
+      "AI Tools",
+      "SEO Optimization"
+    ],
+    "project_status": "Live",
+    "date_started": "2026-09-01",
+    "date_complete": null,
+    "tech_use": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "MongoDB",
+      "GSAP",
+      "Motion",
+      "Vector Search",
+      "MCP"
+    ],
+    "project_url": "https://imazgen.xyz/",
+    "redirect": true,
+    "redirect_url": "https://imazgen.xyz/",
+    "role": "Founder & Full-Stack Developer",
+    "client_name": "Personal Product",
+    "client_feedback": "",
+    "key_features": [
+      {
+        "title": "18,000+ Free Prompts",
+        "desc": "A curated library for Midjourney, Nano Banana (Gemini), Stable Diffusion, DALL·E and Leonardo with no paywalls, credits or forced sign-ups."
+      },
+      {
+        "title": "Remixable Variable Templates",
+        "desc": "Prompts structured with customizable {{variables}} so creators can adapt subjects, styles and moods in one click."
+      },
+      {
+        "title": "Reverse Image-to-Prompt",
+        "desc": "768-dimensional semantic vector search that finds matching prompts from an uploaded image."
+      },
+      {
+        "title": "Open MCP Server & REST API",
+        "desc": "Free Model Context Protocol server plus /api/v1 search, random and enhance endpoints for AI agents and developers."
+      },
+      {
+        "title": "Developer Ecosystem",
+        "desc": "Companion packages for ComfyUI, n8n, Chrome, Figma and Canva that bring the prompt library into existing workflows."
+      },
+      {
+        "title": "SEO-First Architecture",
+        "desc": "ISR for 21,000+ prompt pages, split sitemaps, outcome playbooks, JSON-LD and llms.txt for search and AI discoverability."
+      }
+    ],
+    "challenges_faced": "Serving 21,000+ prompt pages quickly required pre-rendering top slugs, on-demand ISR, split sitemaps and a non-destructive data layer that consolidates duplicate categories without mutating the database.",
+    "lessons_learned": "Designing a read-only data boundary, semantic search and an MCP interface taught me how to build a product that serves both human visitors and AI agents.",
+    "team_size": 1,
+    "collaborators": [
+      "Nafis Mahmud Ayon"
+    ],
+    "project_images": [
+      "/images/projects/imazgen.png",
+      "/images/projects/imazgen-mcp.png"
+    ],
+    "project_videos": [],
+    "documentation_links": [
+      "https://imazgen.xyz/mcp"
+    ],
+    "github_repo": "",
+    "downloadable_resources": [],
+    "updated_at": "2026-11-30T00:00:00.000",
+    "tags": [
+      "ai-prompts",
+      "nextjs",
+      "full-stack",
+      "mcp",
+      "seo",
+      "web-development"
+    ],
+    "views_count": null,
+    "likes": null,
+    "comments": null,
+    "description": [
+      "ImaZGen is an open, 100% free library of 18,000+ curated AI image prompts built for creators, designers and AI agents who want structured, reusable visual language.",
+      "Every prompt supports customizable {{variables}}, is organized into outcome playbooks and model hubs, and is indexed with semantic vector search for reverse image-to-prompt discovery.",
+      "A free MCP server, REST API and companion packages for ComfyUI, n8n, Chrome, Figma and Canva extend the library into the tools people already use.",
+      "Built with Next.js 16, React 19, TypeScript, Tailwind v4, MongoDB, GSAP and Motion, with ISR, split sitemaps and structured data for strong SEO and Core Web Vitals."
+    ],
+    "mode": "normal"
   }
 ]
